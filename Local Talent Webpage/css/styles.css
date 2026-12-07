@@ -1,5 +1,5 @@
 /* CSS Reset */
-body, header, nav, main, footer, img, h1, h3, ul {
+body, header, nav, main, footer, img, h1, h3, ul, figure, figcaption, section, aside, audio, video {
     margin: 0;
     padding: 0;
     border: 0;
