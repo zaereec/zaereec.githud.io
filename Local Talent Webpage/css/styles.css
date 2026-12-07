@@ -307,7 +307,8 @@ footer a {
 
     /* Style rules for videos */
     video {
-       margin: 24px 0 auto 4%;
+        display: block !important;
+        margin: 24px 0 auto 4%;
     }
         
 }
