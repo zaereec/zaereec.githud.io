@@ -16,7 +16,7 @@ header {
    font-family: "Lora", serif;
 }
 
-img {
+img, video {
     max-width: 100%;
     display: block;
 }
@@ -300,7 +300,7 @@ footer a {
         background-color: #d6d6c2;
     }
 
-    /* Styles rules for the form */
+    /* Style rules for the form */
     form {
         width: auto;
     }
