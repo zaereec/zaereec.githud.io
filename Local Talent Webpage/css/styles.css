@@ -306,7 +306,7 @@ footer a {
     }
 
     /* Style rules for videos */
-    responsive. {
+    video {
         width: 100%;
         max-width: 800px;
         height: auto;
