@@ -133,22 +133,6 @@ main p {
   border-radius: 8px;
 }
 
-.scroll-gallery {
-    display: flex;          
-    overflow-x: auto;       
-    gap: 12px;              
-    padding: 10px;
-    scroll-snap-type: x mandatory; 
-}
-
-.scroll-gallery img {
-    height: 250px;           
-    width: auto;            
-    border-radius: 8px;      
-    scroll-snap-align: start;
-    flex-shrink: 0;          
-}
-
 /* Style rules for class and id selectors */
 .link {
     color: #000000;
