@@ -304,5 +304,14 @@ footer a {
     form {
         width: auto;
     }
+
+    /* Style rules for videos */
+    responsive. {
+        width: 100%;
+        max-width: 800px;
+        height: auto;
+        display: black;
+        border-radius: 8px;
+    }
         
 }
