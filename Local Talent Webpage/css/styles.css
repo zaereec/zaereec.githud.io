@@ -298,6 +298,27 @@ footer a {
         background-color: #d6d6c2;
     }
 
+    /* Style rule removes defalut page margins so the table touches the screen edges */
+    body {
+        margin: 0;
+        font-family: sans-serif;
+    }
+
+    table {
+        width: 100%; /* Streaches the table across its container */
+        border-collaspe: collaspe; /* Merges adjacent cell brothers into a single line */
+    }
+
+    th, td {
+        border: 1px solid #cccccc;
+        padding: 12px;
+        text-align: left;
+    }
+
+    thread {
+        background-color: #f4f4f4;
+    }
+
     /* Styles rules for the form */
     form {
         width: auto;
