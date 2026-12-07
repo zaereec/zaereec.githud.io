@@ -309,6 +309,7 @@ footer a {
     video {
         display: block !important;
         margin: 24px auto !important;
+        justify-content: center;
     }
         
 }
