@@ -301,6 +301,11 @@ footer a {
     }
 
     /* Style rules for the form */
+    .form-container {
+      display: flex;
+      justify-content: center;
+    }
+    
     form {
         width: auto;
     }
