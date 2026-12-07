@@ -307,11 +307,7 @@ footer a {
 
     /* Style rules for videos */
     video {
-        width: 100%;
-        max-width: 800px;
-        height: auto;
-        display: black;
-        border-radius: 8px;
+       margin: 0 auto 4%;
     }
         
 }
