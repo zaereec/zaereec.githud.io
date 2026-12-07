@@ -274,6 +274,7 @@ footer a {
         border-collaspe: collaspe;
         margin: 0 auto;
         width: 100%;
+        table-layout: fixed;
         padding: 1%;
     }
 
@@ -287,6 +288,7 @@ footer a {
     th, td {
         border: 1px solid #0000cc;
         padding: 1%;
+        text-align: center;
     }
 
     th, {
