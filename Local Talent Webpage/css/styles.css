@@ -170,6 +170,10 @@ main p {
   object-position: top;
 }
 
+.crop-right {
+  object-position: right;
+}
+
 #contact {
     text-align: center;
 }
