@@ -117,6 +117,7 @@ main p {
 .about-image-gallery {
   display: flex;
   flex-direction: row;
+  flex-wrap: wrap;       
   justify-content: center;
   gap: 10px;              
   width: 100%;
@@ -126,7 +127,7 @@ main p {
 }
 
 .about-image-gallery img {
-  width: 45%;             
+  flex: 1 1 220px;        
   max-width: 350px;       
   height: 450px;          
   object-fit: cover;      
