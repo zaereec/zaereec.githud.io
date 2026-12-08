@@ -29,16 +29,29 @@ img, video {
   width: 100%;
   padding-top: 50px;
   padding-bottom: 50px;
-  background-color: d6d6c2;
+  background-color: #d6d6c2;
 }
 
-.hero-image-gallery img {
+.hero-image-gallery figure {
   width: 33%;
   max-width: 350px;
+  margin: 0;   
+}
+
+.hero-image-gallery figure img {
+  width: 100%;
   height: 450px;
   object-fit: cover;
   border-radius: 12px;
-  background-color: d6d6c2;
+  background-color: #d6d6c2;
+  display: block;
+}
+
+.hero-image-gallery figcaption {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 1rem;
+  color: #000000;
 }
 
 /* Style rules for mobile viewport */
