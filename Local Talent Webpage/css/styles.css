@@ -49,6 +49,10 @@ img, video {
   display: block;
 }
 
+.crop-top {
+  object-position: top;
+}
+
 .hero-image-gallery figcaption {
   margin-top: 10px;
   text-align: left;
