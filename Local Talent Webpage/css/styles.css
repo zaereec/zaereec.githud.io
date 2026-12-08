@@ -27,13 +27,13 @@ img, video {
   justify-content: center;
   gap: 10px;       
   width: 100%;
-  padding-top: 50px;
-  padding-bottom: 50px;
+  padding-top: 50px 20px;
+  box-sizing: border-box;
   background-color: #d6d6c2;
 }
 
 .hero-image-gallery figure {
-  flex: 1;
+  flex: 0 1 350px;
   width: 100%;
   margin: 0;   
 }
