@@ -139,7 +139,7 @@ main p {
 }
 
 .about-image-gallery img {
-  flex: 1 1 220px;        
+  flex: 1;        
   max-width: 350px;       
   height: 450px;          
   object-fit: cover;      
