@@ -128,7 +128,7 @@ main p {
 .about-image-gallery img {
   width: 45%;             
   max-width: 350px;       
-  height: 400px;          
+  height: 450px;          
   object-fit: cover;      
   border-radius: 8px;
 }
@@ -198,8 +198,8 @@ footer a {
 
 .hero-image-gallery img {
   width: 33%;
-  max-width: 400px;
-  height: 800px;
+  max-width: 350px;
+  height: 450px;
   object-fit: cover;
   border-radius: 12px;
   background-color: d6d6c2;
