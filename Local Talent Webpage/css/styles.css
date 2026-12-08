@@ -128,7 +128,7 @@ main p {
 .about-image-gallery img {
   width: 45%;             
   max-width: 450px;       
-  height: 750px;          
+  height: 550px;          
   object-fit: cover;      
   border-radius: 8px;
 }
