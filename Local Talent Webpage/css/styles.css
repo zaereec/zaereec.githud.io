@@ -49,10 +49,6 @@ img, video {
   display: block;
 }
 
-.crop-top {
-  object-position: top;
-}
-
 .hero-image-gallery figcaption {
   margin-top: 10px;
   text-align: center;
@@ -168,6 +164,10 @@ main p {
 
 .round {
     border-radius: 6px;
+}
+
+.crop-top {
+  object-position: top;
 }
 
 #contact {
