@@ -129,8 +129,7 @@ main p {
 
 .about-image-gallery {
   display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;       
+  flex-direction: row;      
   justify-content: center;
   gap: 10px;              
   width: 100%;
