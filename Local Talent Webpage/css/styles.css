@@ -34,8 +34,8 @@ img, video {
 
 .hero-image-gallery img {
   width: 33%;
-  max-width: 150px;
-  height: 250px;
+  max-width: 250px;
+  height: 350px;
   object-fit: cover;
   border-radius: 12px;
   background-color: d6d6c2;
@@ -128,7 +128,7 @@ main p {
 .about-image-gallery img {
   width: 45%;             
   max-width: 250px;       
-  height: 350px;          
+  height: 400px;          
   object-fit: cover;      
   border-radius: 8px;
 }
