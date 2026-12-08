@@ -128,7 +128,7 @@ main p {
 .about-image-gallery img {
   width: 45%;             
   max-width: 350px;       
-  height: 450px;          
+  height: 500px;          
   object-fit: cover;      
   border-radius: 8px;
 }
@@ -150,7 +150,6 @@ main p {
 .round {
     border-radius: 6px;
 }
-
 
 #contact {
     text-align: center;
@@ -198,8 +197,8 @@ footer a {
 
 .hero-image-gallery img {
   width: 33%;
-  max-width: 350px;
-  height: 450px;
+  max-width: 250px;
+  height: 350px;
   object-fit: cover;
   border-radius: 12px;
   background-color: d6d6c2;
