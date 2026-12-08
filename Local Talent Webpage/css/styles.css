@@ -172,8 +172,8 @@ main p {
   object-position: top;
 }
 
-.crop-right {
-  object-position: right;
+.crop-batter {
+  object-position: 68% center;
 }
 
 #contact {
