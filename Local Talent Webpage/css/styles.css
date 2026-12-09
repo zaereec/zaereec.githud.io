@@ -152,6 +152,7 @@ main p {
   border-radius: 8px;
 }
 
+/* Makes ONLY the images with the "small-gallery" class smaller */
 .about-image-gallery.small-gallery img {
   flex: 1;
   min-width: 0;
@@ -421,4 +422,5 @@ video {
 .table-video-row.wide-row {
   max-width: 1000px;
   margin: 30px auto;
+  align-items: flex-end;
 }
