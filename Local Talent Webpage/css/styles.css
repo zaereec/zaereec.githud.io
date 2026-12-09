@@ -153,10 +153,10 @@ main p {
 }
 
 /* Makes ONLY the images in the "small-gallery" proportional to a 4-image row */
-.about-image-gallery .small-gallery {
+.about-image-gallery.small-gallery {
   justify-content: center; /* Centers the 2 or 3 images cleanly in the row */
 }
-.about-image-gallery .small-gallery img {
+.about-image-gallery.small-gallery img {
   flex: 0 1 23%;
   min-width: 0;
   max-width: 350px;
@@ -417,11 +417,12 @@ video {
 }
 
 /* Makes ONLY the videos with the "wide-video" class bigger */
-.video-box .wide-video {
+.video-box.wide-video {
+  flex: 0 0 450px;
   max-width: 450px;
 }
 
-.table-video-row .wide-row {
+.table-video-row.wide-row {
   max-width: 1000px;
   margin: 30px auto;
 }
