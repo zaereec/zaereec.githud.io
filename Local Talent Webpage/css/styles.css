@@ -140,7 +140,7 @@ main p {
   gap: 10px;              
   width: 100%;
   margin: 40px auto;     
-  padding: 0 40px;
+  padding: 0 50px;
   box-sizing: border-box;
 }
 
@@ -148,6 +148,7 @@ main p {
   flex: 1;
   width: 100%;
   max-width: 100%;
+  height: 550px;
   aspect-ratio: 3 / 4;
   object-fit: cover;      
   border-radius: 8px;
