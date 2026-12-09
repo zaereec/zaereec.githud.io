@@ -146,8 +146,7 @@ main p {
 
 .about-image-gallery img {
   flex: 1;
-  width: 350px;
-  height: 550px;
+  min-width: 0;
   aspect-ratio: 3 / 4;
   object-fit: cover;      
   border-radius: 8px;
