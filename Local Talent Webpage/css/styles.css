@@ -153,10 +153,10 @@ main p {
 }
 
 /* Makes ONLY the images in the "small-gallery" proportional to a 4-image row */
-.about-image-gallery.small-gallery {
+.about-image-gallery .small-gallery {
   justify-content: center; /* Centers the 2 or 3 images cleanly in the row */
 }
-.about-image-gallery.small-gallery img {
+.about-image-gallery .small-gallery img {
   flex: 1;
   min-width: 0;
   max-width: 350px;
