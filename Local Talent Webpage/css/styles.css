@@ -371,40 +371,44 @@ video {
 
 /* Style rules for table and video */
 .table-video-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: stretch;    
-  gap: 20px;                 
-  max-width: 50%;
-  margin: 0 auto;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;        
+  justify-content: center;
+  gap: 30px;                   
+  max-width: 850px;            
+  margin: 20px auto;
 }
 
-.table-box,
-.video-box {                
-  min-width: 0;
+.table-box {
+  flex: 1.4;                  
   display: flex;
+  flex-direction: column;    
+  min-width: 0;
 }
 
 .table-box table {
-  width: 100%;  
-  height: 100%;
+  width: 100%;
+  height: auto;               
   border-collapse: collapse;
-  font-size: 1.15em;           
+  font-size: 16px;
 }
 
 .table-box th,
 .table-box td {
-  padding: 10px 12px;          
+  padding: 12px 14px;
+  text-align: center;
 }
 
 .video-box {
-  flex: 1;                 
+  flex: 1;                   
+  max-width: 300px; 
   min-width: 0;
 }
 
 .video-box video {
   display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto; 
+  border-radius: 8px;
 }
