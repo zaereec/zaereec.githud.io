@@ -147,7 +147,7 @@ main p {
 
 .about-image-gallery img {
   flex: 1;
-  min-width: 0;
+  width: 100%;
   max-width: 350px;       
   height: 450px;          
   object-fit: cover;      
@@ -177,7 +177,7 @@ main p {
 }
 
 .crop-batter {
-  object-position: 60% center;
+  object-position: 65% center;
 }
 
 .crop-bottom {
