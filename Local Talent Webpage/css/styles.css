@@ -241,8 +241,8 @@ footer a {
 
 .hero-image-gallery img {
   width: 33%;
-  max-width: 250px;
-  height: 350px;
+  max-width: 350px;
+  height: 450px;
   object-fit: cover;
   border-radius: 12px;
   background-color: #d6d6c2;
@@ -424,5 +424,4 @@ video {
 .table-video-row .wide-row {
   max-width: 1000px;
   margin: 30px auto;
-  align-items: flex-end;
 }
