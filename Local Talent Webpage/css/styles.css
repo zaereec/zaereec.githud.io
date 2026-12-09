@@ -63,6 +63,17 @@ img, video {
 }
 
 /* Style rules for mobile viewport */
+img, video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
 .hero-image-gallery {
   display: flex;
   flex-direction: column;
