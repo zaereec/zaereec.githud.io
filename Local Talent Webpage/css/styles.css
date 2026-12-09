@@ -277,8 +277,10 @@ footer a {
     }
 
     nav li a {
-        padding: 0.5em;
-    }
+    display: block;
+    color: #f6eee4;
+    padding: 0.5em 2em;
+    text-decoration: none;
 }
 
 /* Media Query for Large Desktop Viewports */
@@ -305,9 +307,12 @@ footer a {
         font-size: 1.5em;
     }
 
-    nav li a {
-        padding: 0.5em 1.5em;
-    }
+nav li a {
+    display: block;
+    color: #f6eee4;
+    padding: 0.5em 2em;
+    text-decoration: none;
+}
 
     nav li a:hover {
         color: #2a1f14;
