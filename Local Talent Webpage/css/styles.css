@@ -387,7 +387,7 @@ video {
 .table-box table {
   width: 100%;                
   border-collapse: collapse;
-  font-size: 13px;           
+  font-size: 1.15em;           
 }
 
 .table-box th,
