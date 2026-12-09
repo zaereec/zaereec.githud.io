@@ -153,7 +153,7 @@ main p {
 }
 
 .about-image-gallery.small-gallery img {
-  width: 350px;
+  width: 50%;
   height: auto;
 }
 
