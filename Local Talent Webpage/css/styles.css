@@ -308,7 +308,7 @@ footer a {
         margin-left: 5%;
     }
 
-    /* Style rules for table */
+/* Style rules for table */
     table {
         border: 1px solid #2a1f14;
         border-collaspe: collaspe;
@@ -340,7 +340,7 @@ footer a {
         background-color: #d6d6c2;
     }
 
-    /* Style rules for the form */
+/* Style rules for the form */
     .form-container {
       display: flex;
       justify-content: center;
@@ -350,10 +350,17 @@ footer a {
         width: auto;
     }
 
-    /* Style rules for videos */
-    video {
-        display: block !important;
-        margin: 30px auto !important;
-    }
-        
+/* Style rules for videos */
+  .video-row {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+}
+
+.video-row video {
+    flex: 1 1 300px;
+    max-width: 640px;
+    width: 100%;
+    height: auto;
 }
