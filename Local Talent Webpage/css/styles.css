@@ -157,7 +157,7 @@ main p {
   justify-content: center; /* Centers the 2 or 3 images cleanly in the row */
 }
 .about-image-gallery.small-gallery img {
-  flex: 0 1 28%;
+  flex: 0 1 30%;
   min-width: 0;
   max-width: 350px;
   aspect-ratio: 3 / 4;
@@ -241,7 +241,7 @@ footer a {
 
 .hero-image-gallery img {
   width: 33%;
-  max-width: 350px;
+  max-width: 300px;
   height: auto;
   object-fit: cover;
   border-radius: 12px;
