@@ -59,15 +59,14 @@ img {
 /* Style rules for mobile viewport */
 
 
-/* Style rules to show mobile class and hide tab-desk class */
+/* Style rules to show mobile class and hide tab-desk class and menu-links id*/
 .mobile {
     display: block;
 }
 
-.tab-desk {
+.tab-desk, #menu-links {
     display: none;
 }
-
 
 /* Style rules for header area */
 .mobile h1, .mobile h3 {
@@ -88,29 +87,22 @@ img {
   font-style: normal;
 }
 
-/* Style rules for navigation area */
-nav {
-    background-color: #0000cc;
-}
-
-nav ul {
-    list-style: none;
-    text-align: center;
-}
-
-nav li {
-    display: block;
-    font-size: 1.5em;
-    font-family: Geneva, Arial, sans-serif;
-    font-weight: bold;
-    border-top: 0.5px solid #f6eee4;
-}
-
-nav li a {
-    display: block;
+/* Style rules for hamburger menu */
+.mobile nav a {
     color: #f6eee4;
-    padding: 0.5em 2em;
+    font-family: Geneva, Arial, sans-serif;
+    text-align: center;
+    font-size: 2em;
     text-decoration: none;
+    padding: 3%;
+    display: block;
+}
+
+.mobile nav a.menu icon {
+    display: block;
+    position: absolute;
+    right: 0;
+    top: 0;
 }
 
 /* Style rules for main content */
@@ -257,13 +249,23 @@ footer a {
         display: block;
     }
 
-    .mobile {
+    .mobile, .mobile-nav {
         display: none;
     }
 
     /* Tablet Viewport: Style rules for nav area */
+    nav {
+    background-color: #0000cc;
+}
+
+    nav ul {
+    list-style: none;
+    text-align: center;
+}
+    
     nav li {
-        border-top: none;
+        font-size: 1.5em;
+        font-family: Geneva, Arial, sans-serif;
         display: inline-block;
         font-size: 1.25em;
     }
