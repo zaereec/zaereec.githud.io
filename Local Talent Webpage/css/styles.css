@@ -152,6 +152,11 @@ main p {
   border-radius: 8px;
 }
 
+.about-image-gallery.small-gallery img {
+  width: 350px;
+  height: auto;
+}
+
 /* Style rules for class and id selectors */
 .link {
     color: #000000;
