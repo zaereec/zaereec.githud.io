@@ -16,10 +16,6 @@ header {
    font-family: "Lora", serif;
 }
 
-h2 {
-  text-align: center;
-}
-
 img, video {
     max-width: 100%;
     display: block;
@@ -126,6 +122,10 @@ main {
     font-weight: <weight>;
     font-style: normal;
     background-color: #d6d6c2;
+}
+
+h2 {
+    text-align: center;
 }
 
 main p {
