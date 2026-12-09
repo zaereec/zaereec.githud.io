@@ -351,7 +351,12 @@ footer a {
     }
 
 /* Style rules for videos */
-  .video-row {
+video {
+    display: block !important;
+    margin: 30px auto !important;
+}
+    
+.video-row {
       display: flex;
       gap: 20px;
       justify-content: center;
