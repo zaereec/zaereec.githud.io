@@ -63,7 +63,39 @@ img, video {
 }
 
 /* Style rules for mobile viewport */
+.hero-image-gallery {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  padding: 15px;
+  box-sizing: border-box;
+  background-color: #d6d6c2;
+}
 
+.hero-image-gallery figure {
+  width: 100%;
+  margin: 0;
+}
+
+.hero-image-gallery figure img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 12px;
+  background-color: #d6d6c2;
+  display: block;
+}
+
+.hero-image-gallery figcaption {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 1rem;
+  color: #000000;
+}
 
 /* Style rules to show mobile class and hide tab-desk class and menu-links id*/
 .mobile {
