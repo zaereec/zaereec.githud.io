@@ -412,3 +412,13 @@ video {
   height: auto; 
   border-radius: 8px;
 }
+
+/* Makes ONLY the videos with the "wide-video" class bigger */
+.video-box.wide-video {
+  max-width: 450px;
+}
+
+.table-video-row.wide-row {
+  max-width: 1000px;
+  margin: 30px auto;
+}
