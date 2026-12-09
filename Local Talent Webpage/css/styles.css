@@ -149,7 +149,7 @@ main p {
   flex: 1;
   min-width: 0;
   max-width: 350px;       
-  height: 420px;          
+  height: 450px;          
   object-fit: cover;      
   border-radius: 8px;
 }
@@ -177,7 +177,7 @@ main p {
 }
 
 .crop-batter {
-  object-position: 68% center;
+  object-position: 60% center;
 }
 
 #contact {
