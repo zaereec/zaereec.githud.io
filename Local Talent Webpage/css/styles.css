@@ -180,6 +180,10 @@ main p {
   object-position: 60% center;
 }
 
+.crop-bottom {
+  object-position: bottom;
+}
+
 #contact {
     text-align: center;
 }
