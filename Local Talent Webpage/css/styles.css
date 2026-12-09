@@ -355,11 +355,10 @@ footer a {
       display: flex;
       gap: 20px;
       justify-content: center;
-      flex-wrap: wrap;
 }
 
 .video-row video {
-    flex: 1 1 300px;
+    flex: 1;
     max-width: 640px;
     width: 100%;
     height: auto;
