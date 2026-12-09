@@ -152,15 +152,17 @@ main p {
   border-radius: 8px;
 }
 
-/* Makes ONLY the images with the "small-gallery" class smaller */
+/* Makes ONLY the images in the "small-gallery" proportional to a 4-image row */
+.about-image-gallery.small-gallery {
+  justify-content: center; /* Centers the 2 or 3 images cleanly in the row */
+}
 .about-image-gallery.small-gallery img {
   flex: 1;
   min-width: 0;
-  max-width: 350px
+  max-width: 350px;
   aspect-ratio: 3 / 4;
   object-fit: cover;      
   border-radius: 8px;
-  margin: 0 auto;
 }
 
 /* Style rules for class and id selectors */
