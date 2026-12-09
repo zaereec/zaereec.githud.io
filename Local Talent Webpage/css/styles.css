@@ -153,8 +153,13 @@ main p {
 }
 
 .about-image-gallery.small-gallery img {
-  width: 50%;
-  height: auto;
+  flex: 1;
+  min-width: 0;
+  max-width: 350px
+  aspect-ratio: 3 / 4;
+  object-fit: cover;      
+  border-radius: 8px;
+  margin: 0 auto;
 }
 
 /* Style rules for class and id selectors */
